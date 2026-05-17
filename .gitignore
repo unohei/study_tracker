@@ -1,0 +1,19 @@
+# Node
+node_modules/
+.next/
+
+# Go
+bin/
+tmp/
+
+# Environment
+.env
+
+# macOS
+.DS_Store
+
+# Docker
+postgres_data/
+
+# Logs
+*.log
